@@ -34,7 +34,7 @@
       badge: 'Sports Injury Rehabilitation',
       title: 'Athletic Recovery & Return-to-Play Lab',
       summary: 'Structured recovery for ACL/MCL ligament reconstruction, meniscus tears, rotator cuff tendinitis, tennis elbow, and hamstring pulls.',
-      sessionInfo: '50 mins per session • Led by Dr. Vikramaditya Singh',
+      sessionInfo: '50 mins per session • Led by Dr. Gaurav Kumar',
       modalities: [
         'Kinesio taping & biomechanical movement screening',
         'Cryotherapy, soft-tissue mobilization & dry needling',
@@ -295,7 +295,7 @@
         <h3 id="modalTitle" style="font-family:var(--font-serif);font-size:2rem;margin:.7rem 0 .4rem;">"Back On The Cricket Pitch 5 Months After My ACL Tear"</h3>
         <p style="font-size:.84rem;font-weight:700;color:var(--forest-800);margin:0 0 .9rem;">Aman Kumar Verma • Gardanibagh, Patna • Sports Injury Rehab</p>
         <p style="color:var(--ink-700);">
-          "After my ACL reconstruction surgery, I could barely bend my knee past 45 degrees and worried I wouldn't play again. Dr. Vikramaditya Singh created a structured 15-session milestone chart—from swelling reduction and quad activation to agility ladders. The Anisabad clinic's rehab bay and constant encouragement got me sprinting confidently again."
+          "After my ACL reconstruction surgery, I could barely bend my knee past 45 degrees and worried I wouldn't play again. Dr. Gaurav Kumar created a structured 15-session milestone chart—from swelling reduction and quad activation to agility ladders. The Anisabad clinic's rehab bay and constant encouragement got me sprinting confidently again."
         </p>
         <div style="background:var(--bg-cream);padding:.9rem 1rem;border-radius:12px;margin:1rem 0 1.25rem;font-size:.86rem;">
           <strong>Program Completed:</strong> 15-Session Ortho &amp; Post-Op Rehab + Sports Agility Return Protocol
@@ -306,7 +306,7 @@
         closeModal();
         preselectBooking({
           treatment: 'Sports Injury Rehabilitation',
-          doctor: 'Dr. Vikramaditya Singh (PT)',
+          doctor: 'Dr. Gaurav Kumar (PT)',
           packageName: '15-Session Ortho & Post-Op'
         });
       });
